@@ -1,0 +1,39 @@
+{
+  "name": "spec-knowledge",
+  "version": "0.1.0",
+  "description": "MCP server for storing and searching specs with SQLite full-text search and Cloudflare Workers AI embeddings",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "node --no-warnings --import tsx --test \"tests/**/*.test.ts\"",
+    "lint": "tsc --noEmit"
+  },
+  "author": "namvo",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  },
+  "type": "module",
+  "bin": {
+    "spec-knowledge": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "private": false,
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NhatNamVo/spec-knowledge.git"
+  }
+}
